@@ -18,3 +18,9 @@ __pycache__/
 # OS files
 .DS_Store
 Thumbs.db
+
+
+# Trained models (large files)
+savefile/
+*.keras
+*.h5
